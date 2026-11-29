@@ -30,3 +30,15 @@ _2026-08-09_
 | Performance | High | Medium |
 
 _2026-08-18_
+
+## Example
+
+```
+# Minimal reproduction of the issue
+# Run with: [command here]
+input = prepare_test_data()
+output = process(input)
+assert output.status == 'ok', f'Expected ok, got {output.status}'
+```
+
+_2026-11-29_
