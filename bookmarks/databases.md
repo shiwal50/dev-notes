@@ -1,17 +1,45 @@
-# databases - bookmark
+# databases - code patterns
 
-This article finally made it click for me.
+## Pattern 1: Initialization with cleanup
 
-## Summary
+```
+// pseudocode - adapt to your language
+resource = databases.init(config)
+try {
+    result = resource.process(input)
+    return result
+} finally {
+    resource.close()
+}
+```
 
-The 80/20 rule applies here - focus on the common case first. 80% of databases usage needs only 3-4 configuration options. The rest are for specialized scenarios.
+## Pattern 2: Retry with backoff
 
-## Key points
+```
+// pseudocode
+for attempt in range(max_retries):
+    try:
+        return databases.execute(params)
+    except RetryableError:
+        sleep(backoff * 2^attempt)
+raise MaxRetriesExceeded
+```
 
-- databases and trpc are often used together, but they solve different problems
-- The ecosystem is mature - prefer well-maintained libraries over rolling your own
-- The official examples are good starting points but skip error handling - add your own
+## Pattern 3: Circuit breaker
 
-Related: trpc, svelte
+```
+// pseudocode
+if circuit.is_open():
+    return fallback_value
+try:
+    result = databases.call(args)
+    circuit.record_success()
+    return result
+except:
+    circuit.record_failure()
+    if circuit.should_open():
+        circuit.open()
+    raise
+```
 
-_2026-06-10_
+_2026-06-21_
