@@ -57,3 +57,9 @@ assert output.status == 'ok', f'Expected ok, got {output.status}'
 ```
 
 _2026-10-05_
+
+## Update (2026-11-30)
+
+Added some context from a recent project. We hit the exact issue described in the 'Gotchas' section. The fix was straightforward once we identified it, but finding the root cause took hours.
+
+_2026-11-30_
