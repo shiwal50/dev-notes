@@ -19,3 +19,4 @@ _2026-08-16_
 ## Related
 
 - **websockets**: Solves the same problem differently - tradeoffs worth understanding
+
