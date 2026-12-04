@@ -41,3 +41,13 @@ config:
 ```
 
 _2026-10-26_
+
+## Comparison with websockets
+
+| Aspect | This | websockets |
+|--------|------|----------|
+| Maturity | Stable | Evolving |
+| Community | Large | Growing |
+| Learning curve | Steep | Gentle |
+
+_2026-12-04_
