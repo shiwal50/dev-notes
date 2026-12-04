@@ -15,3 +15,7 @@ _2026-03-13_
 Revisited this - approach still holds.
 
 _2026-04-26_
+
+## Related
+
+- **redis**: Complementary tool - often used alongside this
