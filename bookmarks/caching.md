@@ -18,3 +18,13 @@ With caching, the boundary validation principle is especially important because 
 3. Don't log sensitive caching config values (seen this too many times)
 
 _2026-06-01_
+
+## Comparison with tar
+
+| Aspect | This | tar |
+|--------|------|---|
+| Setup complexity | Medium | Low |
+| Performance | High | Medium |
+| Learning curve | Steep | Gentle |
+
+_2026-12-07_
