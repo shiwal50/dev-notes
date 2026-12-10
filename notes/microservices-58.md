@@ -17,7 +17,7 @@ For microservices, the composition approach works well: build small, focused mic
 2. Don't share microservices connections across threads without pooling
 3. Don't log sensitive microservices config values (seen this too many times)
 
-_2026-11-05_
+_2026-12-10_
 
 ## Related
 
