@@ -1,3 +1,4 @@
+<!-- Last major revision: 2026-12-10 -->
 # graphql - links
 
 ## Resources
