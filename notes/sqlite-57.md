@@ -30,3 +30,4 @@ _2026-08-04_
 ## Related
 
 - **kubernetes**: Uses a similar pattern - worth comparing approaches
+
