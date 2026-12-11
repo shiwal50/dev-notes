@@ -30,3 +30,9 @@ _Updated 2026-08-06_
 **Q: Is this production-ready?**
 
 A: Tested up to ~10k concurrent connections. Beyond that, you need to shard or use a different approach.
+
+## FAQ
+
+**Q: How does this scale?**
+
+A: Use this when you need the specific guarantees it provides. For simpler cases, the alternative is fine.
