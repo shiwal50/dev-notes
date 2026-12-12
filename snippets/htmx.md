@@ -26,3 +26,13 @@ echo "4. Check response format"
 ```
 
 _2026-11-02_
+
+## Comparison with gcp
+
+| Aspect | This | gcp |
+|--------|------|---|
+| Performance | High | Medium |
+| Setup complexity | Medium | Low |
+| Maturity | Stable | Evolving |
+
+_2026-12-12_
