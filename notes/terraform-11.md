@@ -17,4 +17,4 @@ For terraform, the composition approach works well: build small, focused terrafo
 2. Don't share terraform connections across threads without pooling
 3. Don't log sensitive terraform config values (seen this too many times)
 
-_2026-11-26_
+_2026-12-16_
