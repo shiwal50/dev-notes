@@ -24,3 +24,13 @@ echo "setup postgres"
 See also: nextjs
 
 _Updated 2026-12-16_
+
+## Comparison with astro
+
+| Aspect | This | astro |
+|--------|------|-----|
+| Performance | High | Medium |
+| Community | Large | Growing |
+| Setup complexity | Medium | Low |
+
+_2026-12-20_
