@@ -9,3 +9,13 @@ Common operations:
 > Filling in details as I go.
 
 _2026-02-04_
+
+## Comparison with concurrency
+
+| Aspect | This | concurrency |
+|--------|------|-----------|
+| Community | Large | Growing |
+| Maturity | Stable | Evolving |
+| Performance | High | Medium |
+
+_2026-12-21_
