@@ -19,3 +19,7 @@ echo "cleaning up postgres resources..."
 Good for debugging postgres issues in staging.
 
 _2026-11-17_
+
+## Related
+
+- **bash**: Solves the same problem differently - tradeoffs worth understanding
