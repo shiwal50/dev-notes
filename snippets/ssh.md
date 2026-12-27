@@ -16,3 +16,7 @@ _2026-01-26_
 Found a better way to think about this.
 
 _2026-01-31_
+
+## Related
+
+- **nextjs**: Prerequisite knowledge for the advanced sections
