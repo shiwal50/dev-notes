@@ -1,3 +1,4 @@
+<!-- Last major revision: 2026-12-28 -->
 # sed
 
 ## What I got wrong
