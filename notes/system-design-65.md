@@ -1,3 +1,4 @@
+<!-- Last major revision: 2026-12-28 -->
 # system-design deep dive
 
 Spent some time really understanding how system-design works under the hood.
