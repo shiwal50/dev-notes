@@ -20,3 +20,17 @@ Clarified a few points that were vague. Specifically, the initialization order m
 
 _2026-08-15_
 
+
+## Example
+
+```
+# Configuration template
+config:
+  timeout: 5000
+  retries: 3
+  pool_size: 10
+  log_level: info
+  # Override per environment via env vars
+```
+
+_2026-12-29_
