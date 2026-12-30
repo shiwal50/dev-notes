@@ -49,3 +49,9 @@ _2026-11-21_
 Revisited this - the approach still holds up. Added some benchmarks: latency dropped from ~200ms to ~50ms after applying the batching strategy described above.
 
 _2026-11-24_
+
+## Update (2026-12-30)
+
+Clarified a few points that were vague. Specifically, the initialization order matters: configure logging first, then connections, then start the worker pool. Doing it out of order causes silent failures.
+
+_2026-12-30_
