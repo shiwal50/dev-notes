@@ -1,3 +1,4 @@
+<!-- Last major revision: 2027-01-02 -->
 # tar
 
 Quick tar reference:
